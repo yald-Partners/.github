@@ -2,7 +2,7 @@
 
 **Cabinet indépendant d'externalisation de la paie, basé à Paris.** Quatre associés qui gèrent la paie, la DSN et l'administration du personnel des TPE, des PME et des cabinets d'expertise comptable, partout en France.
 
-🌐 [yald-partners.org](https://yald-partners.org/) · [Expertises](https://yald-partners.org/expertises/) · [Blog paie et RH](https://yald-partners.org/blog/) · [Guides](https://yald-partners.org/ressources/)
+🌐 [yald-partners.org](https://yald-partners.org/) · [LinkedIn](https://www.linkedin.com/company/yald-partners/) · [Expertises](https://yald-partners.org/expertises/) · [Blog paie et RH](https://yald-partners.org/blog/) · [Guides](https://yald-partners.org/ressources/)
 
 ## Ce que nous publions en open source
 
